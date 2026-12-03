@@ -8,14 +8,14 @@ function HomePage() {
       <section className="hero">
         <div className="heroOverlay" />
         <div className="heroContent">
-          <h1>Azure Bay Retreat</h1>
-          <p className="tagline">Experience Oceanic Elegance</p>
+          <h1>Azure Bay Hotel</h1>
+          <p className="tagline">Discover Your Perfect Coastal Escape</p>
           <button className="cta" onClick={() => navigate('/rooms-and-suites')}>Explore Rooms</button>
         </div>
       </section>
       <section className="intro">
         <h2>Welcome to Luxury</h2>
-        <p>Set on the pristine shores of Goa, Azure Bay Retreat blends modern design with coastal serenity.</p>
+        <p>Set on the pristine shores of Goa, Azure Bay Hotel blends modern design with coastal serenity.</p>
       </section>
       <section className="featured">
         <h2>Featured Rooms</h2>
@@ -45,7 +45,7 @@ function RoomsPage() {
 function AboutPage() {
   return (
     <main className="page">
-      <h2>About Azure Bay Retreat</h2>
+      <h2>About Azure Bay Hotel</h2>
       <p>Founded in 2015, our resort blends Goan heritage with contemporary luxury. We are committed to sustainable hospitality and unforgettable guest experiences.</p>
     </main>
   );
@@ -144,7 +144,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="header">
-        <div className="logo" onClick={() => navigate('/')}>Azure Bay Retreat</div>
+        <div className="logo" onClick={() => navigate('/')}>Azure Bay Hotel</div>
         <nav className={`nav ${menuOpen ? 'open' : ''}`} aria-label="Primary">
           <ul>
             <li><a href="/" onClick={e => { e.preventDefault(); navigate('/'); }}>Home</a></li>
@@ -160,7 +160,7 @@ export default function App() {
       </header>
       {renderPage()}
       <footer className="footer">
-        <p>© {new Date().getFullYear()} Azure Bay Retreat. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Azure Bay Hotel. All rights reserved.</p>
       </footer>
     </div>
   );

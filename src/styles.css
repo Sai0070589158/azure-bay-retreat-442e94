@@ -61,3 +61,24 @@ button:hover {transform:scale(1.05);}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
 }
+/* Updated using GENESIS no-token editor */
+
+/* GENESIS VISUAL THEME START */
+:root {
+  --genesis-editor-background: #494846;
+  --genesis-editor-text: #ffffff;
+  --genesis-editor-accent: #f8e9b9;
+}
+html, body, #root, .page, .site {
+  background-color: var(--genesis-editor-background) !important;
+}
+body, body p, body li, body h1, body h2, body h3, body h4, body h5, body h6 {
+  color: var(--genesis-editor-text) !important;
+}
+button, input[type='button'], input[type='submit'], .btn, .button, .cta, [class*='button'] {
+  background-color: var(--genesis-editor-accent) !important;
+  border-color: var(--genesis-editor-accent) !important;
+  color: #14243a !important;
+}
+a:not([class*='button']) { color: var(--genesis-editor-accent) !important; }
+/* GENESIS VISUAL THEME END */
